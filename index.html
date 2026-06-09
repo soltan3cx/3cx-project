@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="theme-color" content="#363535">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.6, minimum-scale=1.0">
+  <meta name="description" content="3CX">
+  <title>3CX Webclient</title>
+
+    <style media="screen" type="text/css">
+        .loading {
+            opacity: 1;
+            position: fixed;
+            height: 100%;
+            width: 100%;
+            top: 0;
+            left: 0;
+            background-color: var(--bg-tertiary, #363535);
+            z-index: 1100;
+        }
+        .loading-finished {
+            transition: opacity .3s, z-index .3s;
+            opacity: 0;
+            z-index: -1;
+        }
+        .loading img {
+            position:absolute;
+            top:0;
+            left:0;
+            right:0;
+            bottom:0;
+            margin:auto;
+        }
+    </style>
+
+  <!-- CSS will be injected by webpack here -->
+  <!-- Preload link tags will be injected by webpack here -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/manifest/icon_192x192.png">
+<link rel="stylesheet" href="styles.65096e33b076cbd6.css"></head>
+
+<body>
+
+  <app>
+  </app>
+
+<div class="loading" id="splash-screen">
+    <img src="assets/img/brand?ngsw-bypass">
+</div>
+
+  <!-- Scripts will be injected by webpack here -->
+<script src="runtime.0d7dbb2f11567da1.js" type="module"></script><script src="polyfills.23b5f96e3c2207d1.js" type="module"></script><script src="main.5ad612821fed0573.js" type="module"></script></body>
+</html>
